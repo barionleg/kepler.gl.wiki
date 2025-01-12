@@ -1,4 +1,7 @@
+https://github.com/barionleg/kepler.gl/wiki
+
 https://github.com/keplergl/kepler.gl/wiki
+
 
 
 https://kepler.gl/demo
